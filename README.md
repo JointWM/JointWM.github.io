@@ -11,8 +11,8 @@ Xiaomi EV World Model Team
 
 <div align="center">
 
-[![Page](https://img.shields.io/badge/%F0%9F%8C%90%20Project%20-Page-00bfff)](https://wm-research.github.io/JointWM)
-[![Tech Report](https://img.shields.io/static/v1?label=Paper&message=PDF&color=red&logo=arxiv)](https://arxiv.org/abs/2601.xxxxx)
+[![Page](https://img.shields.io/badge/%F0%9F%8C%90%20Project%20-Page-00bfff)](https://jointwm.github.io/)
+[![Tech Report](https://img.shields.io/static/v1?label=Paper&message=PDF&color=red&logo=arxiv)](https://arxiv.org/pdf/2605.18137)
 <!-- [![Model](https://img.shields.io/static/v1?label=%F0%9F%A4%97%20Model&message=HuggingFace&color=yellow)](https://huggingface.co/collections/robbyant/lingbot-world)
 [![Model](https://img.shields.io/static/v1?label=%F0%9F%A4%96%20Model&message=ModelScope&color=purple)](https://www.modelscope.cn/models/Robbyant/lingbot-world-base-cam)
 [![License](https://img.shields.io/badge/License-Apache--2.0-green)](LICENSE.txt) -->
