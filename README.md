@@ -3,9 +3,9 @@
 <div align="center">
   <!-- <img src="assets/teaser.png"> -->
 
-<h1>Xiaomi EV World Model: A Joint World Model Integrating Reconstruction and Generation for Autonomous Driving</h1>
+<h1>Xiaomi Auto World Model: A Joint World Model Integrating Reconstruction and Generation for Autonomous Driving</h1>
 
-Xiaomi EV World Model Team
+Xiaomi Auto World Model Team
 
 </div>
 
@@ -26,7 +26,7 @@ Xiaomi EV World Model Team
 
 
 ## 🔥 News
-- 🔥 [2026-05-20] We release the technical report for Xiaomi EV World Model!
+- 🔥 [2026-05-20] We release the technical report for Xiaomi Auto World Model!
 
 
 ## 🎬 Demo Results
@@ -92,7 +92,14 @@ Xiaomi EV World Model Team
 If you find this work useful for your research, please cite our paper:
 
 ```
-@article{
+@article{zhou2026xiaomievworldmodel,
+      title={Xiaomi EV World Model: A Joint World Model Integrating Reconstruction and Generation for Autonomous Driving}, 
+      author={Lijun Zhou and Hongcheng Luo and Zhenxin Zhu and Cheng Chi and Mingfei Tu and Kaixin Xiong and Lei Gong and Zhanqian Wu and Zehan Zhang and Fangzhen Li and Hao Li and Yingying Shen and Jiale He and Haohui Zhu and Shan Zhao and Kai Wang and Zhiwei Zhan and Yuechuan Pu and Kaiyuan Tan and Ruiling Yang and Xianqi Wang and Tianyi Yan and Jiawei Zhou and Lei Zhang and Jingyang Zhao and Xi Zhou and Chitian Sun and Chenming Wu and Jiong Deng and Hongwei Xie and Ming Lu and Kun Ma and Long Chen and Guang Chen and Hangjun Ye and Bing Wang and Haiyang Sun},
+      year={2026},
+      eprint={2605.18137},
+      archivePrefix={arXiv},
+      primaryClass={cs.CV},
+      url={https://arxiv.org/abs/2605.18137}, 
 }
 ```
 
